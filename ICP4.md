@@ -1,6 +1,6 @@
 #IOT ICP4 
 ## Description
-Our goal was to use the node-red software to read the weather pattern from the OpenWeatherMap website to 
+Our goal was to use the node-red software to read the weather pattern from the OpenWeatherMap website and sent the weather information to Gmail as well as Twitter
 ![gmail]("C:\Users\maraj\Desktop\gmail_ICP.PNG")
 ![gmail]("C:\Users\maraj\Desktop\twitter_ICP.PNG")
 
