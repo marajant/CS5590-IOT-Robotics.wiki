@@ -1,3 +1,5 @@
 # ICP5
-## 
+## Objective
+the main purpose for this ICP was to use node red to connect to a sensor tag via Bluetooth. Then we are to use the data gathered data in order to visualize it in away that is easy for the user to consume and understand. However when downloading the Bluetooth sensor nodes we had no luck in getting them to connect them to the actual sensor tags on our windows machines. Users who had a Mac OS did have luck and were able to visualize the temperature, humidity, pressure and light intensity using the datat gathered from the sensor tag. At the end of the class period the conclusion was made that there were issues with this ICP and that the instructors will figure it out and get back to the students on how to get past this road block.
+
 ![image1](https://github.com/marajant/CS5590-IOT-Robotics/blob/master/ICP5/Documentation/flow.PNG)
